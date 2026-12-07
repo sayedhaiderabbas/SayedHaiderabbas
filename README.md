@@ -1,4 +1,4 @@
-# Hi, I'm Haider Kazmie 👋
+# Hi, I'm Sayed Haider Abbas 👋
 
 ### Cybersecurity Student | Aspiring SOC Analyst | Blue Team
 
