@@ -1,55 +1,114 @@
-# Hi, I'm Sayed Haider Abbas 👋
+Hi, I'm Sayed Haider Abbas 👋
 
-### Cybersecurity Student | Aspiring SOC Analyst | Blue Team
+Cybersecurity | Aspiring SOC Analyst | Blue Team | Security Research
 
-Welcome to my cybersecurity learning journey.
+Welcome to my GitHub profile!
 
-I am building my cybersecurity knowledge from the fundamentals to advanced defensive security through structured learning, practical labs, hands-on investigations, and documented projects.
+I am a cybersecurity professional in development, focused on defensive security, SOC operations, threat detection, incident response, and security research.
 
-## 🎯 About Me
+I believe in building practical skills through structured learning, authorised security labs, technical investigations, and documented projects.
 
-- 🎓 Cybersecurity Student
-- 🛡️ Focused on SOC Operations and Blue Team Security
-- 💻 Learning Networking, Linux, Windows, and Security Fundamentals
-- 🔍 Interested in Threat Detection, SIEM, Incident Response, and Digital Forensics
-- 📚 Committed to continuous learning and practical experience
+---
 
-## 🗺️ My Cybersecurity Roadmap
+🎯 About Me
 
-| Level | Learning Area | Status |
-|---|---|---|
-| 01 | Cybersecurity Fundamentals | 🔄 Starting |
-| 02 | Networking Fundamentals | ⏳ Planned |
-| 03 | Linux & Windows Fundamentals | ⏳ Planned |
-| 04 | SOC Fundamentals | ⏳ Planned |
-| 05 | SIEM — Wazuh & Splunk | ⏳ Planned |
-| 06 | Log Analysis & Detection | ⏳ Planned |
-| 07 | Incident Response & DFIR | ⏳ Planned |
-| 08 | Threat Intelligence & Hunting | ⏳ Planned |
-| 09 | Advanced Blue Team | ⏳ Planned |
-| 10 | Detection Engineering | ⏳ Planned |
+- 🛡️ Cybersecurity Student & Aspiring SOC Analyst
+- 💻 Completed a six-month Cybersecurity Internship at CyberLegends (June–November 2026)
+- 🎓 Completed Cybersecurity (IT & OT) Virtual Internship coursework at EDWartens
+- 📊 Achieved 100% in the EDWartens final assessment
+- 🔐 NCSA and CDSA training through PKCERT
+- 🌐 CPA (PISF Associate) Programme
+- 📍 Originally from Parachinar, Pakistan | Currently pursuing further studies in Islamabad
 
-## 🧪 Hands-on Learning
+🧭 Current Professional Focus — SOC Analysis & Blue Team
 
-Every completed module will include:
+- Security Operations & Monitoring
+- SIEM — Splunk, SPL & Wazuh
+- Threat Detection & Threat Hunting
+- Incident Response & Investigation
+- Windows Event Log Analysis
+- Endpoint Detection & Response (EDR)
+- Cyber Threat Intelligence
+- Digital Forensics & Incident Response
+- Networking, Linux & Windows
+- IT & OT Cybersecurity
 
-- Practical lab exercises
-- Screenshots and technical evidence
-- Step-by-step documentation
-- Tools and commands used
-- Lessons learned and troubleshooting
-- A dedicated GitHub repository when the module is complete
+🛠️ Technologies & Tools
 
-## 🛠️ Technologies I Plan to Learn
+Security & Monitoring
 
-Networking • Linux • Windows • Wireshark • Sysmon • Wazuh • Splunk • SIEM • MITRE ATT&CK
+Splunk | Wazuh | Wireshark | Sysmon | MITRE ATT&CK
 
-*These are learning targets, not claims of completed expertise.*
+Security Testing & Research
 
-## 🎯 Career Objective
+Burp Suite | Nmap | Kali Linux
 
-My long-term goal is to develop into a skilled SOC Analyst and advance towards Blue Team Operations, Threat Hunting, and Detection Engineering.
+Systems & Networking
 
-**Learn → Practice → Document → Verify → Publish**
+Linux | Windows | TCP/IP | Network Security
 
-> Building real skills, one completed module at a time.
+Tools are explored within authorised learning and testing environments.
+
+🚀 Featured Research Project
+
+PHANTOM-X — Self-Evolving Cyber Defense Architecture
+
+An independent cybersecurity research and development initiative exploring adaptive and intelligent defensive security architectures.
+
+Research Areas:
+
+- Moving Target Defense (MTD)
+- Zero Trust Architecture
+- Intelligent Threat Detection
+- Adaptive Security Mechanisms
+- Automated Threat Isolation
+- Security Monitoring & Audit Logging
+- Resilience and Recovery
+
+Project Vision:
+
+Explore how adaptive defensive architectures can improve cyber resilience, strengthen security operations, and respond intelligently to evolving threats.
+
+🧪 Practical Learning & Development
+
+My approach follows:
+
+1. Learn — Understand security concepts.
+2. Practice — Perform authorised hands-on labs.
+3. Investigate — Analyse logs, alerts and security events.
+4. Document — Maintain technical evidence and reports.
+5. Verify — Test and validate implementations.
+6. Publish — Share completed projects and research.
+
+🏆 Training & Professional Development
+
+- CyberLegends — Six-Month Cybersecurity Internship
+- EDWartens — Cybersecurity (IT & OT) Virtual Internship Coursework
+- PKCERT — NCSA Training
+- PKCERT — CDSA Training
+- PISF — CPA (Associate) Programme
+- SOC Analyst Level 1 — Splunk Learning Path
+
+🎯 Career Objective
+
+My goal is to develop into a skilled SOC Analyst and progress towards:
+
+- Advanced Blue Team Operations
+- Threat Hunting
+- Detection Engineering
+- Incident Response
+- Cyber Defense Research
+
+I am committed to ethical cybersecurity, responsible research, digital safety, and continuous professional development.
+
+---
+
+📌 My Professional Philosophy
+
+LEARN → PRACTICE → INVESTIGATE → DOCUMENT → VERIFY → PUBLISH
+
+Detect Threats. Analyze Risks. Strengthen Defenses. Secure the Future.
+
+📍 Pakistan
+
+🌐 CyberLegends: https://cyberlegends.org
