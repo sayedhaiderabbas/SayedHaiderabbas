@@ -4,9 +4,9 @@ Cybersecurity | Aspiring SOC Analyst | Blue Team | Security Research
 
 Welcome to my GitHub profile!
 
-I am a cybersecurity professional in development, focused on defensive security, SOC operations, threat detection, incident response, and security research.
+I am a cybersecurity learner focused on defensive security, SOC operations, threat detection, incident response, and security research.
 
-I believe in building practical skills through structured learning, authorised security labs, technical investigations, and documented projects.
+I believe in building practical skills through structured learning, authorized security labs, technical investigations, and documented projects.
 
 ---
 
@@ -47,7 +47,9 @@ Systems & Networking
 
 Linux | Windows | TCP/IP | Network Security
 
-Tools are explored within authorised learning and testing environments.
+Tools are explored within authorized learning and testing environments.
+
+---
 
 🚀 Featured Research Project
 
@@ -74,8 +76,8 @@ Explore how adaptive defensive architectures can improve cyber resilience, stren
 My approach follows:
 
 1. Learn — Understand security concepts.
-2. Practice — Perform authorised hands-on labs.
-3. Investigate — Analyse logs, alerts and security events.
+2. Practice — Perform authorized hands-on labs.
+3. Investigate — Analyze logs, alerts and security events.
 4. Document — Maintain technical evidence and reports.
 5. Verify — Test and validate implementations.
 6. Publish — Share completed projects and research.
@@ -103,6 +105,16 @@ I am committed to ethical cybersecurity, responsible research, digital safety, a
 
 ---
 
+🌐 My Professional Platforms
+
+- Portfolio: https://magnificent-centaur-db3e52.netlify.app
+- Cybersecurity Blog — HK CyberLegends: https://hkcyberlegends.blogspot.com
+- LinkedIn: https://www.linkedin.com/in/sayed-haider-abbas-4849bb425/
+- Instagram: https://www.instagram.com/sayedhaider__abbas/
+- Facebook: https://www.facebook.com/share/1BcEGboTpC/
+- TikTok: https://www.tiktok.com/@haider..kazmi07
+- CyberLegends: HK Cyberlegends
+
 📌 My Professional Philosophy
 
 LEARN → PRACTICE → INVESTIGATE → DOCUMENT → VERIFY → PUBLISH
@@ -111,4 +123,6 @@ Detect Threats. Analyze Risks. Strengthen Defenses. Secure the Future.
 
 📍 Pakistan
 
-🌐 CyberLegends: https://cyberlegends.org
+---
+
+Thanks for visiting my GitHub profile!
