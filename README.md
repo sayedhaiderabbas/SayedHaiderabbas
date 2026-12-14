@@ -1,128 +1,113 @@
-Hi, I'm Sayed Haider Abbas 👋
+# Sayed Haider Abbas
 
-Cybersecurity | Aspiring SOC Analyst | Blue Team | Security Research
+**Cybersecurity | SOC Analysis & Blue Team | Aspiring SOC Analyst | Cyber Defense Research**
 
-Welcome to my GitHub profile!
+Welcome to my GitHub profile. I am focused on defensive cybersecurity, security operations, threat detection, incident response, and responsible security research.
 
-I am a cybersecurity learner focused on defensive security, SOC operations, threat detection, incident response, and security research.
-
-I believe in building practical skills through structured learning, authorized security labs, technical investigations, and documented projects.
+I build practical skills through structured learning, authorized labs, technical investigations, and documented projects.
 
 ---
 
-🎯 About Me
+## About Me
 
-- 🛡️ Cybersecurity Student & Aspiring SOC Analyst
-- 💻 Completed a six-month Cybersecurity Internship at CyberLegends (June–November 2026)
-- 🎓 Completed Cybersecurity (IT & OT) Virtual Internship coursework at EDWartens
-- 📊 Achieved 100% in the EDWartens final assessment
-- 🔐 NCSA and CDSA training through PKCERT
-- 🌐 CPA (PISF Associate) Programme
-- 📍 Originally from Parachinar, Pakistan | Currently pursuing further studies in Islamabad
+- Cybersecurity learner focused on SOC operations and Blue Team security
+- Completed a six-month cybersecurity internship at **CyberLegends** (June–November 2026)
+- Completed **EDWartens Cybersecurity (IT & OT) Virtual Internship** coursework
+- Achieved **100%** in the EDWartens final assessment
+- Completed **NCSA** and **CDSA** training through **PKCERT**
+- Participating in the **CPA (PISF Associate) Programme**
+- Based in Pakistan
 
-🧭 Current Professional Focus — SOC Analysis & Blue Team
+## Current Focus — SOC Analysis & Blue Team
 
-- Security Operations & Monitoring
-- SIEM — Splunk, SPL & Wazuh
-- Threat Detection & Threat Hunting
-- Incident Response & Investigation
-- Windows Event Log Analysis
-- Endpoint Detection & Response (EDR)
-- Cyber Threat Intelligence
-- Digital Forensics & Incident Response
-- Networking, Linux & Windows
-- IT & OT Cybersecurity
+- Security operations, monitoring, and alert triage
+- SIEM: Splunk, SPL, and Wazuh
+- Threat detection and threat hunting
+- Incident response and investigation
+- Windows Event Log analysis
+- Endpoint Detection and Response (EDR)
+- Cyber threat intelligence
+- Digital forensics and incident response (DFIR)
+- Networking, Linux, and Windows fundamentals
+- IT & OT cybersecurity
 
-🛠️ Technologies & Tools
+## Technologies & Tools
 
-Security & Monitoring
+**Security monitoring:** Splunk, Wazuh, Wireshark, Sysmon, MITRE ATT&CK
 
-Splunk | Wazuh | Wireshark | Sysmon | MITRE ATT&CK
+**Security testing and research:** Burp Suite, Nmap, Kali Linux
 
-Security Testing & Research
+**Systems and networking:** Linux, Windows, TCP/IP, Network Security
 
-Burp Suite | Nmap | Kali Linux
-
-Systems & Networking
-
-Linux | Windows | TCP/IP | Network Security
-
-Tools are explored within authorized learning and testing environments.
+I explore tools and techniques only in authorized learning, research, and testing environments.
 
 ---
 
-🚀 Featured Research Project
+## Featured Research — PHANTOM-X
 
-PHANTOM-X — Self-Evolving Cyber Defense Architecture
+**PHANTOM-X — Self-Evolving Cyber Defense Architecture**
 
-An independent cybersecurity research and development initiative exploring adaptive and intelligent defensive security architectures.
+An independent cybersecurity research and development initiative exploring adaptive defensive security architectures.
 
-Research Areas:
-
+**Research areas**
 - Moving Target Defense (MTD)
 - Zero Trust Architecture
-- Intelligent Threat Detection
-- Adaptive Security Mechanisms
-- Automated Threat Isolation
-- Security Monitoring & Audit Logging
-- Resilience and Recovery
+- Threat detection and security monitoring
+- Adaptive security mechanisms
+- Defensive threat isolation
+- Audit logging, resilience, and recovery
 
-Project Vision:
+**Project vision:** Explore how adaptive defensive architectures can strengthen cyber resilience and support security operations as threats evolve.
 
-Explore how adaptive defensive architectures can improve cyber resilience, strengthen security operations, and respond intelligently to evolving threats.
+*PHANTOM-X is presented here as an ongoing research initiative; this profile does not imply that every proposed capability is production-deployed.*
 
-🧪 Practical Learning & Development
+## Practical Learning Approach
 
-My approach follows:
+1. **Learn** — Understand security concepts and foundations.
+2. **Practice** — Work through authorized hands-on labs.
+3. **Investigate** — Analyze logs, alerts, and security events.
+4. **Document** — Maintain technical notes and evidence.
+5. **Verify** — Test and validate results.
+6. **Publish** — Share completed work and research.
 
-1. Learn — Understand security concepts.
-2. Practice — Perform authorized hands-on labs.
-3. Investigate — Analyze logs, alerts and security events.
-4. Document — Maintain technical evidence and reports.
-5. Verify — Test and validate implementations.
-6. Publish — Share completed projects and research.
+## Training & Professional Development
 
-🏆 Training & Professional Development
+- **CyberLegends** — Six-month Cybersecurity Internship
+- **EDWartens** — Cybersecurity (IT & OT) Virtual Internship coursework
+- **PKCERT** — NCSA Training
+- **PKCERT** — CDSA Training
+- **PISF** — CPA (Associate) Programme
+- **Splunk** — SOC Analyst Level 1 Learning Path
 
-- CyberLegends — Six-Month Cybersecurity Internship
-- EDWartens — Cybersecurity (IT & OT) Virtual Internship Coursework
-- PKCERT — NCSA Training
-- PKCERT — CDSA Training
-- PISF — CPA (Associate) Programme
-- SOC Analyst Level 1 — Splunk Learning Path
+## Career Objective
 
-🎯 Career Objective
+My goal is to grow into a capable SOC Analyst and continue developing in:
 
-My goal is to develop into a skilled SOC Analyst and progress towards:
+- Blue Team operations
+- Threat hunting
+- Detection engineering
+- Incident response
+- Cyber defense research
 
-- Advanced Blue Team Operations
-- Threat Hunting
-- Detection Engineering
-- Incident Response
-- Cyber Defense Research
-
-I am committed to ethical cybersecurity, responsible research, digital safety, and continuous professional development.
+I value ethical cybersecurity, responsible research, digital safety, and continuous professional development.
 
 ---
 
-🌐 My Professional Platforms
+## Professional Links
 
-- Portfolio: https://magnificent-centaur-db3e52.netlify.app
-- Cybersecurity Blog — HK CyberLegends: https://hkcyberlegends.blogspot.com
-- LinkedIn: https://www.linkedin.com/in/sayed-haider-abbas-4849bb425/
-- Instagram: https://www.instagram.com/sayedhaider__abbas/
-- Facebook: https://www.facebook.com/share/1BcEGboTpC/
-- TikTok: https://www.tiktok.com/@haider..kazmi07
-- CyberLegends: HK Cyberlegends
+- **Portfolio:** https://sayedhaiderabbas.github.io/
+- **Cybersecurity Blog:** https://hkcybertech.blogspot.com/
+- **LinkedIn:** https://www.linkedin.com/in/sayed-haider-abbas-4849bb425/
+- **Instagram:** https://www.instagram.com/sayedhaider__abbas/
+- **Facebook:** https://www.facebook.com/share/1BcEGboTpC/
+- **TikTok:** https://www.tiktok.com/@haider..kazmi07
 
-📌 My Professional Philosophy
+## Professional Philosophy
 
-LEARN → PRACTICE → INVESTIGATE → DOCUMENT → VERIFY → PUBLISH
+**LEARN → PRACTICE → INVESTIGATE → DOCUMENT → VERIFY → PUBLISH**
 
-Detect Threats. Analyze Risks. Strengthen Defenses. Secure the Future.
-
-📍 Pakistan
+*Detect threats. Analyze risks. Strengthen defenses. Secure the future.*
 
 ---
 
-Thanks for visiting my GitHub profile!
+Thanks for visiting my profile.
